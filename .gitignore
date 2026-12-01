@@ -27,3 +27,4 @@ efioex6/timestamps.json
 /efioex7/frames
 *.onnx
 /efioex7/models/SmilingWolf__wd-v1-4-moat-tagger-v2
+/efioex7/censored_review
